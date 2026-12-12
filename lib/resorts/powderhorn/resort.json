@@ -1,0 +1,16 @@
+{
+  "name": "Powderhorn",
+  "url": {
+    "host": "https://www.powderhorn.com",
+    "pathname": "/conditions/"
+  },
+  "tags": [
+    "Colorado"
+  ],
+  "ll": [
+    -108.150835,
+    39.069821
+  ],
+  "opening": "2026-12-11",
+  "noaa": "GJT/109,101"
+}
