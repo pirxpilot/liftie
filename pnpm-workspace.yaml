@@ -1,0 +1,5 @@
+allowBuilds:
+  esbuild: false
+overrides:
+  on-headers: npm:@pirxpilot/on-headers@2.0.0
+  debug: ~4
