@@ -40,16 +40,16 @@
     "connect-cachify-static": "~5",
     "connect-gzip-static": "~5",
     "connect-renderer": "^2.0.0",
-    "css-select": "~7.0.0",
-    "debounce": "^3.0.0",
+    "css-select": "~7",
+    "debounce": "^4.0.0",
     "debug": "~4",
     "domelementtype": "^3.0.0",
-    "domhandler": "~6.0.1",
+    "domhandler": "^6.0.1",
     "dynload": "^1.0.2",
     "el-component": "~2",
     "errorhandler": "^1.5.0",
     "esbuild": "^0.28.1",
-    "htmlparser2": "~12.0.0",
+    "htmlparser2": "~12",
     "js-cookie": "^3.0.5",
     "limiter": "~4",
     "lodash": "^4.16.6",
@@ -60,20 +60,15 @@
     "to-title-case": "^1.0.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.13",
-    "commander": "~15.0.0",
+    "@biomejs/biome": "2.6.11",
+    "commander": "~15",
     "postcss": "~8",
     "postcss-cachify": "^5.0.0",
-    "postcss-cli-simple": "~4.0.0",
+    "postcss-cli-simple": "~4",
     "prompt": "~1",
     "undici": "^8.7.0"
   },
   "engines": {
     "node": ">= 20.1.0"
-  },
-  "pnpm": {
-    "overrides": {
-      "debug": "~4"
-    }
   }
 }
