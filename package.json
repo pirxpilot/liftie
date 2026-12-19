@@ -41,7 +41,7 @@
     "connect-gzip-static": "~5",
     "connect-renderer": "^2.0.0",
     "css-select": "~7.0.0",
-    "debounce": "^3.0.0",
+    "debounce": "^4.0.0",
     "debug": "~4",
     "domelementtype": "^3.0.0",
     "domhandler": "~6.0.1",
