@@ -1,4 +1,12 @@
 
+4.5.1 / 2026-12-19
+==================
+
+ * update github actions
+ * upgrade `debounce` to 4.0.0
+ * upgrade `biome` to 2.6.11
+ * migrate to `pnpm` 12
+
 4.5.0 / 2026-12-12
 ==================
 
