@@ -43,6 +43,7 @@ define RUN_ESBUILD_MIN
 endef
 
 all: lint test build
+check: all
 
 # common rules
 

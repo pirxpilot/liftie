@@ -1,21 +1,18 @@
 name: check
-permissions:
-  contents: read
-on: [push, pull_request, workflow_dispatch]
+on:
+  push:
+    tags-ignore:
+      - '[0-9]+.[0-9]+.[0-9]+'
+    branches:
+      - '**'
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-
-      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v6
         with:
-          version: 12
-          run_install: false
-
-      - uses: actions/setup-node@v5
-        with:
-          node-version: 'lts/*'
-          cache: 'pnpm'
-
-      - run: make
+          node-version: lts/*
+      - run: npm install
+      - run: make check
