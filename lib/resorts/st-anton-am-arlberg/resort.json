@@ -1,8 +1,18 @@
 {
   "name": "St. Anton Am Arlberg",
   "url": {
-    "host": "https://www.stantonamarlberg.com",
-    "pathname": "/en/service/lifts-and-pistes"
+    "host": "https://www.skiarlberg.at",
+    "pathname": "/en/live-info/cable-cars-lifts"
+  },
+  "api": {
+    "host": "https://www.skiarlberg.at",
+    "pathname": "/en/live-info/table/lifts",
+    "query": {
+      "regionId": "3",
+      "loadMore": "1",
+      "orderState": "DESC"
+    },
+    "body": {}
   },
   "tags": [
     "Alps",
