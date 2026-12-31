@@ -2,7 +2,21 @@
   "name": "Serfaus-Fiss-Ladis",
   "url": {
     "host": "https://www.serfaus-fiss-ladis.at",
-    "pathname": "/en/Winter-holiday/Piste-map-status-ski-area"
+    "pathname": "/en/winter-holiday/ski-area-status%20and%20piste%20map/piste-map-and-winter-map"
+  },
+  "api": {
+    "host": "https://tirol.mapservices.eu",
+    "pathname": "/nefos_app/frontend/resource/json/Resource.action",
+    "query": {
+      "apiKey": "serfausfissladis",
+      "polylineStubs": "false",
+      "LoadResourcesByCategory": "action",
+      "mode": "LIST",
+      "search.language": "en",
+      "search.season": "WINTER",
+      "search.externalLiveStatus": "true",
+      "search.categories[0]": "19407"
+    }
   },
   "tags": [
     "alps",

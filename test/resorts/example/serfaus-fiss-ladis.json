@@ -1,0 +1,411 @@
+[
+  {
+    "name": "Gamplelift",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Stierlerhüttelift",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Förderband 10 Serfaus",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 8 Serfaus",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 9 Serfaus",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 14 Serfaus",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 13 Serfaus",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 11 Serfaus",
+    "closureState": 0
+  },
+  {
+    "name": "Conveyor belt Serfaus",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 15 Serfaus",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 12 Serfaus",
+    "closureState": 0
+  },
+  {
+    "name": "Wonnelift",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Alpkopfbahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Schöngampbahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Schönjochbahn II",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Fiss Nordseite",
+    "closureState": 2
+  },
+  {
+    "name": "Almbahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Schönjochbahn I",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Möseralm",
+    "closureState": 2
+  },
+  {
+    "name": "Sattelbahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Familienbahn Gampen",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Lazidbahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Masner"
+  },
+  {
+    "name": "Pezidbahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Planseggbahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Komperdell"
+  },
+  {
+    "name": "Königsleithebahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Obere Scheidbahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Lawensbahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Möseralmbahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "4-SB Alpkopf",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Masnerkopfbahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Möserlift",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Waldbahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Pedruslift Fiss",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Förderband 3 Serfaus",
+    "closureState": 0
+  },
+  {
+    "name": "Serfaus Underground",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Förderband 4 Serfaus",
+    "closureState": 0
+  },
+  {
+    "name": "Komperdellbahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Förderband Serfaus",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 5 Serfaus",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 2 Serfaus",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 6 Serfaus",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 7 Serfaus",
+    "closureState": 0
+  },
+  {
+    "name": "Kleinlift Lazid",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Sonnenbahn Ladis-Fiss",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "OPENS_TOMORROW",
+      "date": "2027-01-01T08:30:00"
+    }
+  },
+  {
+    "name": "Moosbahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Arrezjochbahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Lazidlift",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "12er-Bahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Schönjöchllift",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Förderband 2 Fiss",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 7 Fiss",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 14 Fiss",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 4 Fiss",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 8 Fiss",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 12 Fiss",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 3 Fiss",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 9 Fiss",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 13 Fiss",
+    "closureState": 0
+  },
+  {
+    "name": "Conveyor belt Fiss",
+    "closureState": 2
+  },
+  {
+    "name": "Förderband Fiss",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 6 Fiss",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 10 Fiss",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 15 Fiss",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 5 Fiss",
+    "closureState": 0
+  },
+  {
+    "name": "Förderband 11 Fiss",
+    "closureState": 0
+  },
+  {
+    "name": "Poschilift",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Sunliner",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Laustalbahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Scheidbahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Kleinlift Laustal",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Rastbahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  },
+  {
+    "name": "Puinzbahn",
+    "closureState": 0,
+    "combinedState": {
+      "operationalState": "NO_OPERATION_TIME"
+    }
+  }
+]
