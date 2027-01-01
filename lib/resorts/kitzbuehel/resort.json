@@ -2,7 +2,18 @@
   "name": "Kitzbühel",
   "url": {
     "host": "https://www.kitzski.at",
-    "pathname": "/en/skiarea-tyrol/the-kitzbuehel-kirchberg-ski-area-in-tirol-kitzski-is-calling.html"
+    "pathname": "/en/current-info/kitz-lift-status.html"
+  },
+  "api": {
+    "host": "https://www.kitzski.at",
+    "pathname": "/webapi/micadoweb",
+    "query": {
+      "api": "SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api",
+      "client": "https://sgm.kitzski.at",
+      "lang": "en",
+      "region": "kitzski",
+      "type": "lift"
+    }
   },
   "tags": [
     "Alps",
