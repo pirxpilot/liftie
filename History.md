@@ -1,4 +1,14 @@
 
+4.5.2 / 2027-01-01
+==================
+
+ * fix serfaus-fiss-ladis
+ * fix st-anton-am-arlberg
+ * fix soelden
+ * fix ischl
+ * fix kitzbuehel
+ * fix hochfuegen
+
 4.5.1 / 2026-12-19
 ==================
 
